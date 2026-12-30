@@ -1,6 +1,0 @@
-pyproject.toml
-rag_booking_api.egg-info/PKG-INFO
-rag_booking_api.egg-info/SOURCES.txt
-rag_booking_api.egg-info/dependency_links.txt
-rag_booking_api.egg-info/requires.txt
-rag_booking_api.egg-info/top_level.txt
