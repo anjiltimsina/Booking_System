@@ -10,3 +10,10 @@ class DocumentStatus(StrEnum):
     PROCESSING = "processing"
     COMPLETED = "completed"
     FAILED = "failed"
+
+
+
+class Intent(StrEnum):
+    QUESTION = "question"
+    BOOKING = "booking"
+    OTHER = "other"
