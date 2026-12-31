@@ -10,7 +10,9 @@ from app.enums import DocumentStatus
 class Base(DeclarativeBase):
     pass
 
+
 # Here file hash is a fingerprint of the file's content, so same file can't be saved twice.
+
 
 class Document(Base):
     __tablename__ = "documents"

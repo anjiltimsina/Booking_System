@@ -12,7 +12,6 @@ class DocumentStatus(StrEnum):
     FAILED = "failed"
 
 
-
 class Intent(StrEnum):
     QUESTION = "question"
     BOOKING = "booking"

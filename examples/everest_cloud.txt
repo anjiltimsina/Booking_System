@@ -1,0 +1,4 @@
+Everest Cloud is a software company in Kathmandu. It was founded in 2019.
+The Basic plan costs 10 dollars per month. The Pro plan costs 25 dollars per month.
+The Pro plan includes phone support. The Basic plan includes email support only.
+Customers can cancel at any time and get a refund within 14 days.
